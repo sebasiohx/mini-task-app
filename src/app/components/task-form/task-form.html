@@ -1,0 +1,19 @@
+<form>
+  <label for="taskInput">
+    <input
+      id="taskInput"
+      name="taskInput"
+      type="text"
+      placeholder="Escribe una tarea"
+      [(ngModel)]="newTaskValue"
+      (keyup.enter)="addTask()"
+    />
+  </label>
+  <button
+    id="addTaskBtn"
+    type="button"
+    (click)="addTask()"
+  >
+    Agregar tarea
+  </button>
+</form>
